@@ -65,8 +65,11 @@ function renderPublications(items) {
       const venueName = pub.type === "Journal" || pub.type === "Conference"
         ? `<strong>${pub.venue}</strong>`
         : pub.venue;
+      const award = pub.award
+        ? ` <span class="publication-award"><i class="fa-solid fa-trophy" aria-hidden="true"></i> ${pub.award}</span>`
+        : "";
       const venue = pub.venue
-        ? `<div class="periodical"><em>${venueName}</em>${pub.year ? `, ${pub.year}` : ""}.${pub.type ? ` <strong>[${pub.type}]</strong>` : ""}</div>`
+        ? `<div class="periodical"><em>${venueName}</em>${pub.year ? `, ${pub.year}` : ""}.${pub.type ? ` <strong>[${pub.type}]</strong>` : ""}${award}</div>`
         : "";
       const links = Array.isArray(pub.links) && pub.links.length
         ? `<div class="publication-links">${pub.links

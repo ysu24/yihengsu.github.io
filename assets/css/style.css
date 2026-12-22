@@ -82,8 +82,6 @@ a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transform: scale(1.4);
-    transform-origin: 50% 65%;
 }
 
 .sidebar h1 {
@@ -214,6 +212,13 @@ a:hover {
 /* Publications styles */
 .publications .publication {
     margin-bottom: 20px;
+}
+
+.publication-award {
+    margin-left: 0.4em;
+    color: #895200;
+    font-weight: 700;
+    white-space: nowrap;
 }
 
 .publications .publication .title {

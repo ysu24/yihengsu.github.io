@@ -24,7 +24,7 @@
   {
     "title": "No Coin Left Behind: Maximizing Strategic Surplus Against No-Regret Dynamics",
     "authors": "Yiheng Su and Emmanouil-Vasileios Vlatakis-Gkaragkounis",
-    "venue": "Neurips",
+    "venue": "NeurIPS",
     "year": "2026",
     "type": "Conference",
     "links": [
@@ -35,6 +35,7 @@
     "title": "Computational Hardness of Near-Optimal Steering Against Known Learning Dynamics",
     "authors": "Yiheng Su and Emmanouil-Vasileios Vlatakis-Gkaragkounis",
     "venue": "<strong>NeurIPS</strong> DynaFront Workshop",
+    "award": "Best Paper Award",
     "year": "2026",
     "type": "Workshop",
     "links": [
